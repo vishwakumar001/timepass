@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Tractor Animation</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: linear-gradient(skyblue 60%, green 40%);
+      height: 100vh;
+    }
+
+    .road {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 100px;
+      background: #444;
+    }
+
+    .tractor {
+      position: absolute;
+      bottom: 100px;
+      left: -200px;
+      width: 200px;
+      animation: moveTractor 8s linear infinite;
+    }
+
+    @keyframes moveTractor {
+      from {
+        left: -200px;
+      }
+      to {
+        left: 100%;
+      }
+    }
+
+    /* Optional: simple cloud animation */
+    .cloud {
+      position: absolute;
+      top: 50px;
+      width: 120px;
+      animation: moveCloud 20s linear infinite;
+      opacity: 0.8;
+    }
+
+    .cloud:nth-child(1) {
+      left: -150px;
+      animation-delay: 0s;
+    }
+
+    .cloud:nth-child(2) {
+      top: 100px;
+      left: -300px;
+      animation-delay: 10s;
+    }
+
+    @keyframes moveCloud {
+      from { left: -200px; }
+      to { left: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="road"></div>
+
+  <!-- Clouds -->
+  <img src="https://cdn-icons-png.flaticon.com/512/414/414825.png" alt="Cloud" class="cloud">
+  <img src="https://cdn-icons-png.flaticon.com/512/414/414825.png" alt="Cloud" class="cloud">
+
+  <!-- Tractor Image -->
+  <img src="https://cdn-icons-png.flaticon.com/512/3050/3050142.png" alt="Tractor" class="tractor">
+
+</body>
+</html>
